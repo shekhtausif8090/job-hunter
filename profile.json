@@ -1,0 +1,55 @@
+{
+  "name": "Shekh Tausif Shekh jalil",
+  "email": "shekhtausif8090@gmail.com",
+  "summary": "Full stack developer with experience in React and Node.js.",
+  "cover_letter_tone": "warm, professional",
+  "dashboard_url": "",
+
+  "keywords": ["react", "node.js", "typescript", "javascript", "full stack"],
+  "bonus_keywords": ["aws", "graphql", "postgresql"],
+  "exclude_keywords": ["intern", "sales", "recruiter"],
+  "locations": ["remote", "india", "worldwide", "anywhere"],
+  "require_keyword_match": true,
+
+  "min_score": 15,
+  "letter_min_score": 60,
+  "letters_per_run": 5,
+  "max_age_days": 10,
+  "keep_days": 10,
+  "follow_up_days": 6,
+
+  "interview_prep": [],
+  "max_preps_per_run": 2,
+
+  "linkedin_searches": [
+    {"keywords": "React Node.js full stack developer", "location": "India"},
+    {"keywords": "React developer", "location": "Remote"}
+  ],
+
+  "digest": {"enabled": true, "every_run": false, "daily_hour_utc": 14, "top": 5},
+
+  "news": {
+    "enabled": true,
+    "max_queries": 16,
+    "countries": [
+      {"name": "India", "edition": "IN", "matches": ["Indian"]},
+      {"name": "USA", "edition": "US", "matches": ["US", "America", "American"]},
+      {"name": "UK", "edition": "GB", "matches": ["UK", "Britain", "British"]}
+    ],
+    "companies": [
+      {"name": "OpenAI", "matches": ["ChatGPT", "GPT"]},
+      {"name": "Google", "matches": ["Gemini", "DeepMind"]},
+      {"name": "Anthropic", "matches": ["Claude"]},
+      {"name": "Microsoft", "matches": ["Copilot"]},
+      {"name": "Meta", "matches": ["Llama"]}
+    ]
+  },
+
+  "sources": {
+    "remotive": ["software-dev"],
+    "remoteok": true,
+    "feeds": [
+      {"name": "We Work Remotely", "url": "https://weworkremotely.com/categories/remote-programming-jobs.rss"}
+    ]
+  }
+}

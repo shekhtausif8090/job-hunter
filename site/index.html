@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0b6bcb">
+<title>Job Hunter</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Job Hunter</h1>
+  <nav id="views" aria-label="View">
+    <button type="button" data-view="jobs" aria-pressed="true">Jobs</button>
+    <button type="button" data-view="news" aria-pressed="false">AI News</button>
+  </nav>
+  <span id="updated" class="muted"></span>
+  <button id="install" type="button" hidden>Install app</button>
+</header>
+
+<div id="jobsView">
+  <section id="stats" aria-label="Summary"></section>
+  <nav id="tabs" aria-label="Status"></nav>
+  <section class="controls">
+    <input id="q" type="search" placeholder="Search title, company, skill" aria-label="Search">
+    <label>Min score <input id="min" type="number" min="0" max="100" value="0"></label>
+    <label>Sort
+      <select id="sort">
+        <option value="posted">Newest</option>
+        <option value="score">Best match</option>
+      </select>
+    </label>
+    <button id="csv" type="button">Export CSV</button>
+    <button id="backup" type="button">Backup</button>
+    <label class="filebtn">Restore <input id="restore" type="file" accept="application/json" hidden></label>
+  </section>
+  <details id="linkedin" class="panel" hidden>
+    <summary>LinkedIn searches</summary>
+    <p class="muted">These open LinkedIn or Google in your own browser. This app never contacts LinkedIn.</p>
+    <ul id="linkedinList"></ul>
+  </details>
+  <details id="skills" class="panel" hidden>
+    <summary>Skills you are missing most</summary>
+    <div id="skillsList" class="tags"></div>
+  </details>
+  <main id="list" aria-live="polite"></main>
+</div>
+
+<div id="newsView" hidden>
+  <section id="briefing" class="panel"></section>
+  <section class="controls">
+    <input id="nq" type="search" placeholder="Search headlines" aria-label="Search news">
+    <label>Company <select id="nCompany"></select></label>
+    <label>Country <select id="nCountry"></select></label>
+    <label>Type <select id="nType"></select></label>
+    <label>Period
+      <select id="nDays"><option value="1">Today</option><option value="3">3 days</option><option value="7" selected>7 days</option></select>
+    </label>
+  </section>
+  <main id="newsList"></main>
+</div>
+
+<dialog id="letter">
+  <h2 id="letterTitle"></h2>
+  <textarea id="letterText" rows="14"></textarea>
+  <div class="row">
+    <button id="copy" type="button">Copy</button>
+    <button id="mail" type="button">Open in email</button>
+    <button id="followDone" type="button" hidden>Mark followed up</button>
+    <button id="close" type="button">Close</button>
+  </div>
+</dialog>
+
+<footer class="muted">
+  Listings and headlines come from public feeds. Always check the original posting before you apply.
+</footer>
+<script src="app.js"></script>
+<script src="news.js"></script>
+</body>
+</html>
