@@ -10,7 +10,7 @@ You apply yourself. The tool never logs in to a site or applies for you.
 2. `hunter/run.py` drops duplicates, old postings and non-matching jobs, then keeps a rolling history in `site/jobs.json`.
 3. `hunter/scoring.py` scores each job 0–100 from your keywords (title matches count more than description matches), bonus keywords and preferred locations.
 4. `hunter/letters.py` drafts a cover letter for jobs at or above `letter_min_score`. It uses a local template, or an OpenAI-compatible API (Groq by default) if `GROQ_API_KEY` or `LLM_API_KEY` is set.
-5. `site/` is the dashboard. Statuses (applied, interview, offer, rejected) and edited letters live in your browser's local storage. Backup/Restore moves them between devices.
+5. `site/` is the dashboard. Statuses (applied, interview, offer, rejected), edited messages and job details live in your browser's local storage. Backup/Restore moves them between devices; for each item the newer change wins.
 
 ## Quick start
 
@@ -36,6 +36,12 @@ Edit `profile.json`: your name and email, `keywords`, `bonus_keywords`, `exclude
 ## Extra features
 
 **Follow-up reminders.** A job marked *applied* for `follow_up_days` (default 6) with no reply gets an orange **Follow up** button and appears in the *follow up* tab. It opens a ready-to-edit email. **Mark followed up** restarts the timer.
+
+**Messages.** Every job has a message window. Pick the **Message**: cover letter / application email, LinkedIn note to the recruiter (with a 300-character counter), referral request, or follow-up email. Fill in **To** with the recruiter's email if you have one. **Open in email** then opens your email app with the recipient, subject and text filled in. The templates describe you with `pitch` in `profile.json` (it follows "I'm ...", e.g. `"a full stack developer with 4 years of React"`). Without it, the first sentence of `summary` is used. Edits are saved per job and message type; **Reset text** brings back the original.
+
+**Details.** Each job has a **Details** button for interview date and time, round, salary / CTC, notice period, contact person and notes. They show on the card, in the *Upcoming interviews* count, and in Export CSV. **Add to calendar** downloads a calendar invite (.ics) with a reminder an hour before.
+
+**Tracked jobs stay.** Jobs are removed from `jobs.json` after `keep_days`, but anything you marked applied, interview, offer or rejected stays in its tab. The dashboard keeps a copy of the job in your browser and marks it "No longer in the latest job list".
 
 **Interview prep sheets.** Add a job URL or company name to `interview_prep` in `profile.json`. The next run writes a sheet (research, likely technical and behavioural questions, talking points, questions to ask) using the LLM if a key is set, or a local template. Listed jobs stay on the dashboard past the normal expiry. `max_preps_per_run` caps how many are written per run.
 

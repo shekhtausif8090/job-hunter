@@ -64,16 +64,54 @@
   <main id="newsList"></main>
 </div>
 
-<dialog id="letter">
-  <h2 id="letterTitle"></h2>
-  <textarea id="letterText" rows="14"></textarea>
+<dialog id="message" aria-labelledby="msgTitle">
+  <h2 id="msgTitle"></h2>
+  <p id="msgWho" class="muted"></p>
+  <label class="field">Message <select id="msgType"></select></label>
+  <label class="field">To <input id="msgTo" type="email" placeholder="Recruiter email, if you have one"></label>
+  <label class="field" id="msgSubjectRow">Subject <input id="msgSubject"></label>
+  <textarea id="msgText" rows="13" aria-label="Message text"></textarea>
+  <p id="msgCount" class="muted"></p>
   <div class="row">
     <button id="copy" type="button">Copy</button>
     <button id="mail" type="button">Open in email</button>
+    <a id="apply" class="btn" target="_blank" rel="noopener noreferrer">Open job</a>
     <button id="followDone" type="button" hidden>Mark followed up</button>
+    <button id="msgReset" type="button" hidden title="Throw away your edits and show the original text">Reset text</button>
     <button id="close" type="button">Close</button>
   </div>
+  <p class="muted">Your edits are saved on this device and included in Backup.</p>
 </dialog>
+
+<dialog id="prep" aria-labelledby="prepTitle">
+  <h2 id="prepTitle"></h2>
+  <textarea id="prepText" rows="18" aria-label="Interview prep sheet"></textarea>
+  <div class="row">
+    <button id="prepCopy" type="button">Copy</button>
+    <button id="prepClose" type="button">Close</button>
+  </div>
+</dialog>
+
+<dialog id="details" aria-labelledby="dTitle">
+  <h2 id="dTitle"></h2>
+  <p id="dWho" class="muted"></p>
+  <div class="grid2">
+    <label class="field">Interview date and time <input id="dInterview" type="datetime-local"></label>
+    <label class="field">Round <input id="dRound" placeholder="e.g. Technical 1, HR, Manager"></label>
+    <label class="field">Salary / CTC <input id="dCtc" placeholder="e.g. Expected 28 LPA, offered 25 LPA"></label>
+    <label class="field">Notice period <input id="dNotice" placeholder="e.g. 60 days, can buy out"></label>
+  </div>
+  <label class="field">Contact person <input id="dContact" placeholder="Recruiter or hiring manager"></label>
+  <label class="field">Notes <textarea id="dNotes" rows="4" placeholder="Who referred you, what was discussed, next steps"></textarea></label>
+  <div class="row">
+    <button id="dCal" type="button" title="Download a calendar invite with a reminder 1 hour before">Add to calendar</button>
+    <button id="dPrep" type="button" hidden>Prep sheet</button>
+    <button id="dDone" type="button">Done</button>
+  </div>
+  <p class="muted">Saved on this device as you type, and included in Backup and Export CSV.</p>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite" hidden></div>
 
 <footer class="muted">
   Listings and headlines come from public feeds. Always check the original posting before you apply.

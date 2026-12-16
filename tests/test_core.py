@@ -91,5 +91,14 @@ class Pipeline(unittest.TestCase):
             self.assertEqual(letters.remove_phone_numbers(text), text)
 
 
+class Settings(unittest.TestCase):
+    def test_pitch(self):
+        self.assertEqual(run.pitch({"pitch": "a React developer"}), "a React developer")
+        self.assertEqual(run.pitch({"summary": "Full stack developer. Five years."}),
+                         "a Full stack developer")
+        self.assertEqual(run.pitch({"summary": "Engineer in Pune!"}), "an Engineer in Pune")
+        self.assertEqual(run.pitch({"summary": "A tester."}), "A tester")
+        self.assertEqual(run.pitch({}), "")
+
 if __name__ == "__main__":
     unittest.main()

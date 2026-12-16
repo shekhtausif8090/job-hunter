@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -68,8 +69,21 @@ def finish(db: dict, stored: dict, profile: dict, now: datetime) -> dict:
     db["news"] = news.update(profile, stored.get("news", {}), now)
     db["links"] = links.build(profile)
     db["settings"] = {"follow_up_days": profile.get("follow_up_days", 6),
-                      "name": profile.get("name", ""), "email": profile.get("email", "")}
+                      "name": profile.get("name", ""), "email": profile.get("email", ""),
+                      "pitch": pitch(profile)}
     return db
+
+
+def pitch(profile: dict) -> str:
+    """One line about you for the dashboard's message templates: `pitch` in profile.json,
+    else the first sentence of `summary`, written so it follows "I'm ..."."""
+    text = (profile.get("pitch") or "").strip()
+    if not text:
+        summary = (profile.get("summary") or "").strip()
+        text = re.split(r"(?<=[.!?])\s", summary, maxsplit=1)[0].rstrip(".!? ")
+        if text and not re.match(r"(?i)(a|an|the)\b", text):
+            text = f"{'an' if text[0].lower() in 'aeiou' else 'a'} {text}"
+    return text[:200]
 
 
 def main(argv=None) -> int:
