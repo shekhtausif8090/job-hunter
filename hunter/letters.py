@@ -5,11 +5,39 @@ import re
 
 from . import llm
 
-_PHONE = re.compile(r"(?<!\w)(?:\+?\d[\d\s().-]{8,}\d)(?!\w)")
+# A run of digits with phone-style separators, optionally after a "Phone:" style label.
+_PHONE = re.compile(
+    r"(?:\b(?:phone|mobile|mob|tel|ph|cell)\b\s*[:.-]?\s*)?(?<![\w-])(\+?\d[\d \t().-]{8,}\d)(?![\w-])",
+    re.IGNORECASE)
+# Things that look like digit runs but are not phone numbers.
+_NOT_PHONE = (
+    re.compile(r"\d{4}-\d{1,2}-\d{1,2}"),            # 2026-12-16
+    re.compile(r"\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}"),  # 16/12/2026
+    re.compile(r"(?:19|20)\d{2}\s*[-–]\s*(?:19|20)?\d{2}\b"),  # 2019 - 2024
+)
+_LEFTOVER = re.compile(r"[\s,|:-]*")
+
+
+def _drop_phone(match: re.Match) -> str:
+    number = match.group(1)
+    digits = sum(c.isdigit() for c in number)
+    if not 10 <= digits <= 15 or any(p.search(number) for p in _NOT_PHONE):
+        return match.group(0)
+    return ""
 
 
 def remove_phone_numbers(text: str) -> str:
-    return _PHONE.sub("", text)
+    out = []
+    for line in text.split("\n"):
+        cleaned = _PHONE.sub(_drop_phone, line)
+        if cleaned != line:
+            if _LEFTOVER.fullmatch(cleaned):          # the line was only a phone number
+                continue
+            cleaned = re.sub(r"\|\s*\|", "|", cleaned)   # "Name | | email" -> "Name | email"
+            cleaned = re.sub(r",\s*,", ",", cleaned)
+            cleaned = re.sub(r"  +", " ", cleaned).rstrip()
+        out.append(cleaned)
+    return "\n".join(out)
 
 
 def template_letter(job: dict, profile: dict, evaluation: dict) -> str:

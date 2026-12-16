@@ -77,6 +77,18 @@ class Pipeline(unittest.TestCase):
 
     def test_letter_has_no_phone(self):
         self.assertNotIn("9000012345", letters.remove_phone_numbers("Call 9000012345 now"))
+        clean = letters.remove_phone_numbers
+        self.assertEqual(clean("Regards,\nTest\n+91 90000 12345\nt@example.com"),
+                         "Regards,\nTest\nt@example.com")
+        self.assertEqual(clean("Test | Phone: +91 90000 12345 | t@example.com"),
+                         "Test | t@example.com")
+        self.assertEqual(clean("Test, 9000012345, t@example.com"), "Test, t@example.com")
+        self.assertEqual(clean("Hi,\n\nThanks"), "Hi,\n\nThanks")   # paragraph breaks stay
+
+    def test_phone_filter_keeps_dates_and_numbers(self):
+        for text in ("Interview on 2026-12-16 10:30", "Worked there 2019 - 2024",
+                     "Posted 16/12/2026", "10+ years, budget 1500000"):
+            self.assertEqual(letters.remove_phone_numbers(text), text)
 
 
 if __name__ == "__main__":

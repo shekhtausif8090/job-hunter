@@ -39,6 +39,33 @@ class News(unittest.TestCase):
         merged = news.merge(old, fresh + fresh, NOW)
         self.assertEqual([s["url"] for s in merged], ["https://news.test/a"])
 
+    def test_types_match_whole_words(self):
+        self.assertEqual(news.tag("Banks weigh AI impact on lending", CFG)["type"], "Other")
+        self.assertEqual(news.tag("Car dealers try chatbots", CFG)["type"], "Other")
+        self.assertEqual(news.tag("India plans ban on deepfakes", CFG)["type"], "Policy & rules")
+        self.assertEqual(news.tag("EU AI Act takes effect", CFG)["type"], "Policy & rules")
+        self.assertEqual(news.tag("Google launches Gemini 3", CFG)["type"], "Launch & update")
+        self.assertEqual(news.tag("Startup raised $5M in funding", CFG)["type"], "Funding & deals")
+
+    def test_same_headline_merged_with_tags(self):
+        a = {"title": "OpenAI signs deal with Reliance", "url": "https://news.test/1",
+             "published": NOW.isoformat(), "companies": ["OpenAI"], "countries": ["Global"]}
+        b = {**a, "url": "https://news.test/2", "companies": [], "countries": ["India"]}
+        merged = news.merge([], [a, b], NOW)
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0]["companies"], ["OpenAI"])
+        self.assertEqual(merged[0]["countries"], ["India"])
+
+    def test_searched_name_is_tagged(self):
+        xml = (b"<rss><channel><item><title>New model beats benchmarks</title>"
+               b"<link>https://news.test/a</link></item></channel></rss>")
+        cfg = {"companies": [{"name": "Anthropic"}], "countries": [{"name": "India", "edition": "IN"}]}
+        with mock.patch.object(news.sources, "http_get", return_value=xml):
+            found = news.fetch(cfg)
+        self.assertEqual(found[0]["countries"], ["India"])     # from the "AI India" search
+        self.assertEqual(found[1]["companies"], ["Anthropic"])  # from the company search
+        self.assertEqual(len(news.merge([], found, NOW)), 1)
+
     def test_http_feed_urls_are_https(self):
         self.assertTrue(news.feed_url("AI India", "in").startswith("https://"))
 

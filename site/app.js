@@ -3,19 +3,43 @@
 const STATUSES = ["new", "applied", "interview", "offer", "rejected"];
 const STORE = "job-hunter.tracker.v1";
 
+const TEXTS = "job-hunter.texts.v1";
+
 let db = { jobs: [], runs: [], preps: {}, news: {}, links: [], settings: { follow_up_days: 6 } };
-let tracker = loadTracker();   // { [jobId]: { status, at, followed? } }
+let tracker = loadTracker();   // { [jobId]: { status, at: status set, followed?, ts: last change } }
+let texts = loadTexts();       // { ["letter.<id>" | "prep.<id>" | "follow.<id>"]: { text, at } }
 let tab = "new";
+let gap = "";                  // missing skill picked in the skills panel
 const $ = (id) => document.getElementById(id);
 
 function loadTracker() {
   try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; }
 }
 function saveTracker() { localStorage.setItem(STORE, JSON.stringify(tracker)); }
+
+// Edited letters live in one object with timestamps, so Backup can include them and
+// Restore can let the newer edit win. Older versions saved each text under its own key.
+function loadTexts() {
+  let out = {};
+  try { out = JSON.parse(localStorage.getItem(TEXTS)) || {}; } catch { out = {}; }
+  const old = /^job-hunter\.(letter|prep|follow)\.(.+)$/;
+  for (const key of Object.keys(localStorage)) {
+    const m = old.exec(key);
+    if (!m) continue;
+    const k = `${m[1]}.${m[2]}`;
+    if (!out[k]) out[k] = { text: localStorage.getItem(key), at: new Date(0).toISOString() };
+    localStorage.removeItem(key);
+  }
+  localStorage.setItem(TEXTS, JSON.stringify(out));
+  return out;
+}
+function saveTexts() { localStorage.setItem(TEXTS, JSON.stringify(texts)); }
+
 function statusOf(job) { return (tracker[job.id] || {}).status || "new"; }
 function setStatus(job, status) {
-  if (status === "new") delete tracker[job.id];
-  else tracker[job.id] = { status, at: new Date().toISOString() };
+  // "new" is stored too (not deleted), so Restore on another device learns about the reset.
+  const now = new Date().toISOString();
+  tracker[job.id] = { status, at: now, ts: now };
   saveTracker();
   render();
 }
@@ -54,7 +78,8 @@ function visibleJobs() {
   const inTab = tab === "followup" ? followUpDue : (j) => statusOf(j) === tab;
   const jobs = db.jobs.filter((j) =>
     inTab(j) && j.score >= min &&
-    (!q || `${j.title} ${j.company} ${j.matched.join(" ")}`.toLowerCase().includes(q)));
+    (!gap || (j.missing || []).includes(gap)) &&
+    (!q || `${j.title} ${j.company} ${(j.matched || []).join(" ")}`.toLowerCase().includes(q)));
   const key = $("sort").value;
   jobs.sort((a, b) => key === "score" ? b.score - a.score
     : (b.posted || b.first_seen).localeCompare(a.posted || a.first_seen));
@@ -84,11 +109,14 @@ function card(job) {
 function renderSkills() {
   const counts = {};
   db.jobs.filter((j) => j.score >= (Number($("min").value) || 0))
-    .forEach((j) => j.missing.forEach((m) => { counts[m] = (counts[m] || 0) + 1; }));
+    .forEach((j) => (j.missing || []).forEach((m) => { counts[m] = (counts[m] || 0) + 1; }));
   const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 12);
   $("skills").hidden = !top.length;
+  // Click a skill to list the jobs that ask for it but that you are missing; click again to clear.
   $("skillsList").replaceChildren(...top.map(([name, n]) => el("button", {
-    type: "button", textContent: `${name} (${n})`, onclick: () => { $("q").value = name; render(); } })));
+    type: "button", textContent: `${name} (${n})`, ariaPressed: String(gap === name),
+    title: `Show the ${n} jobs that list ${name} as missing`,
+    onclick: () => { gap = gap === name ? "" : name; render(); } })));
 }
 
 function renderLinks() {
@@ -114,7 +142,9 @@ function render() {
     onclick: () => { tab = key; render(); } })));
 
   const jobs = visibleJobs();
-  $("list").replaceChildren(...(jobs.length ? jobs.map(card)
+  const note = gap ? [el("p", { className: "muted" }, `Showing jobs that list ${gap} as a missing skill. `,
+    el("button", { type: "button", textContent: "Show all", onclick: () => { gap = ""; render(); } }))] : [];
+  $("list").replaceChildren(...note, ...(jobs.length ? jobs.map(card)
     : [el("p", { className: "muted", textContent: "Nothing here yet." })]));
   $("updated").textContent = db.updated ? `Updated ${ago(db.updated)}` : "";
   renderSkills();
@@ -125,21 +155,26 @@ function render() {
 let current = null, mode = "letter";
 function openText(job, kind) {
   current = job; mode = kind;
-  const key = `job-hunter.${kind}.${job.id}`;
+  const saved = texts[`${kind}.${job.id}`];
   const base = kind === "letter" ? job.letter : kind === "prep" ? db.preps[job.id].text : followUpText(job);
   $("letterTitle").textContent = `${{ letter: "Cover letter", prep: "Interview prep", follow: "Follow-up" }[kind]}: ${job.title}`;
-  $("letterText").value = localStorage.getItem(key) ?? base;
+  $("letterText").value = saved ? saved.text : base;
   $("followDone").hidden = kind !== "follow";
   $("mail").hidden = kind === "prep";
   $("letter").showModal();
 }
-$("letterText").oninput = () => localStorage.setItem(`job-hunter.${mode}.${current.id}`, $("letterText").value);
+$("letterText").oninput = () => {
+  texts[`${mode}.${current.id}`] = { text: $("letterText").value, at: new Date().toISOString() };
+  saveTexts();
+};
 $("copy").onclick = () => navigator.clipboard.writeText($("letterText").value);
 $("close").onclick = () => $("letter").close();
 $("followDone").onclick = () => {
-  tracker[current.id].followed = new Date().toISOString();
-  localStorage.removeItem(`job-hunter.follow.${current.id}`);
+  const now = new Date().toISOString();
+  tracker[current.id] = { ...tracker[current.id], followed: now, ts: now };
+  delete texts[`follow.${current.id}`];
   saveTracker();
+  saveTexts();
   $("letter").close();
   render();
 };
@@ -157,22 +192,43 @@ function download(name, text, type) {
   a.click();
   URL.revokeObjectURL(a.href);
 }
-const csvCell = (v) => `"${String(v ?? "").replace(/"/g, '""')}"`;
+// Job titles and company names come from third parties. A cell starting with = + - @ (or a
+// tab / carriage return) would run as a formula in Excel or Sheets, so prefix it with '.
+const csvCell = (v) => {
+  let s = String(v ?? "");
+  if (/^[=+\-@\t\r]/.test(s)) s = `'${s}`;
+  return `"${s.replace(/"/g, '""')}"`;
+};
 $("csv").onclick = () => {
   const head = ["status", "score", "title", "company", "location", "source", "posted", "url"];
   const rows = db.jobs.map((j) => [statusOf(j), j.score, j.title, j.company, j.location, j.source, j.posted, j.url]);
-  download("jobs.csv", [head, ...rows].map((r) => r.map(csvCell).join(",")).join("\n"), "text/csv");
+  // The BOM makes Excel read the file as UTF-8 (accents, ₹ and so on).
+  download("jobs.csv", "﻿" + [head, ...rows].map((r) => r.map(csvCell).join(",")).join("\r\n"), "text/csv;charset=utf-8");
 };
-$("backup").onclick = () => download("job-hunter-backup.json", JSON.stringify(tracker), "application/json");
+
+const changed = (v) => (v && (v.ts || v.at)) || "";
+function mergeNewer(mine, incoming) {          // for each key the newer change wins
+  for (const [k, v] of Object.entries(incoming || {})) {
+    if (v && typeof v === "object" && (!mine[k] || changed(v) > changed(mine[k]))) mine[k] = v;
+  }
+}
+$("backup").onclick = () => download("job-hunter-backup.json",
+  JSON.stringify({ version: 2, exported: new Date().toISOString(), tracker, texts }), "application/json");
 $("restore").onchange = async (e) => {
   try {
     const incoming = JSON.parse(await e.target.files[0].text());
-    for (const [id, v] of Object.entries(incoming)) {   // newer change wins
-      if (!tracker[id] || (v.at || "") > (tracker[id].at || "")) tracker[id] = v;
+    if (!incoming || typeof incoming !== "object") throw new Error("not a backup");
+    if (incoming.version === 2) {
+      mergeNewer(tracker, incoming.tracker);
+      mergeNewer(texts, incoming.texts);
+    } else {
+      mergeNewer(tracker, incoming);           // older backups held only the tracker
     }
     saveTracker();
+    saveTexts();
     render();
   } catch { alert("That file is not a valid backup."); }
+  e.target.value = "";                         // lets you pick the same file again
 };
 
 ["q", "min", "sort"].forEach((id) => $(id).addEventListener("input", render));
