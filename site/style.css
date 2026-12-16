@@ -52,3 +52,13 @@ dialog .muted { margin:.2rem 0 .6rem; }
 #msgCount.over { color:#c0392b; font-weight:600; }
 #toast { position:fixed; bottom:1.2rem; left:50%; transform:translateX(-50%); background:var(--fg); color:var(--bg);
   padding:.5rem 1rem; border-radius:.4rem; font-size:.9rem; z-index:10; }
+#sources { margin-bottom:.6rem; }
+#sources button { border-radius:1rem; padding:0 .6rem; font-size:.8rem; margin:0 .3rem .3rem 0; }
+.bars { display:flex; align-items:flex-end; gap:.25rem; height:6rem; padding-top:.4rem; }
+.bars div { flex:1; text-align:center; font-size:.65rem; color:var(--muted); display:flex; flex-direction:column; justify-content:flex-end; height:100%; }
+.bars i { display:block; background:var(--accent); border-radius:.2rem .2rem 0 0; min-height:2px; }
+table.jobs { width:100%; border-collapse:collapse; font-size:.88rem; background:var(--card); }
+table.jobs th, table.jobs td { border-bottom:1px solid var(--line); padding:.35rem .5rem; text-align:left; vertical-align:top; }
+table.jobs th { color:var(--muted); font-weight:600; white-space:nowrap; }
+table.jobs td a { color:var(--accent); text-decoration:none; }
+.tablewrap { overflow-x:auto; }

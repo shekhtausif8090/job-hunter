@@ -1,6 +1,7 @@
 "use strict";
 
-const STATUSES = ["new", "applied", "interview", "offer", "rejected"];
+const STATUSES = ["new", "shortlisted", "applied", "interview", "offer", "rejected", "not interested"];
+const PREFS = "job-hunter.prefs.v1";
 const STORE = "job-hunter.tracker.v1";
 const TEXTS = "job-hunter.texts.v1";
 const DETAILS = "job-hunter.details.v1";
@@ -12,7 +13,9 @@ let tracker = loadObject(STORE);
 let texts = loadTexts();
 // details: { [jobId]: { interview, round, ctc, notice, contact, notes, email, ts } }
 let details = loadObject(DETAILS);
+let prefs = loadObject(PREFS);   // remembered on this device: min score, sort, posted, layout
 let tab = "new";
+let source = "";               // source chip picked, "" = all
 let gap = "";                  // missing skill picked in the skills panel
 const $ = (id) => document.getElementById(id);
 
@@ -113,9 +116,12 @@ function upcomingInterviews() {
 function visibleJobs() {
   const q = $("q").value.trim().toLowerCase();
   const min = Number($("min").value) || 0;
-  const inTab = tab === "followup" ? followUpDue : (j) => statusOf(j) === tab;
+  const inTab = tab === "all" ? () => true : tab === "followup" ? followUpDue : (j) => statusOf(j) === tab;
+  const within = Number($("posted").value) || 0;
+  const oldest = within ? Date.now() - within * 864e5 : 0;
   const jobs = allJobs().filter((j) =>
-    inTab(j) && j.score >= min &&
+    inTab(j) && j.score >= min && (!source || j.source === source) &&
+    (!within || new Date(j.posted || j.first_seen || 0) >= oldest) &&
     (!gap || (j.missing || []).includes(gap)) &&
     (!q || `${j.title} ${j.company} ${(j.matched || []).join(" ")}`.toLowerCase().includes(q)));
   const key = $("sort").value;
@@ -186,18 +192,67 @@ function render() {
     ["Interviews", counts.interview], ["Offers", counts.offer]]
     .map(([label, n]) => el("div", { className: "stat" }, el("b", { textContent: n }), label)));
 
-  const tabs = [...STATUSES.map((s) => [s, `${s} (${counts[s]})`]), ["followup", `follow up (${due})`]];
+  const tabs = [["all", `all (${jobs.length})`], ...STATUSES.map((s) => [s, `${s} (${counts[s]})`]), ["followup", `follow up (${due})`]];
   $("tabs").replaceChildren(...tabs.map(([key, label]) => button(label,
     () => { tab = key; render(); }, { ariaPressed: String(key === tab) })));
 
   const shown = visibleJobs();
   const note = gap ? [el("p", { className: "muted" }, `Showing jobs that list ${gap} as a missing skill. `,
     button("Show all", () => { gap = ""; render(); }))] : [];
-  $("list").replaceChildren(...note, ...(shown.length ? shown.map(card)
-    : [el("p", { className: "muted", textContent: "Nothing here yet." })]));
+  const body = !shown.length ? [el("p", { className: "muted", textContent: "Nothing here yet." })]
+    : $("layout").value === "table" ? [table(shown)] : shown.map(card);
+  $("list").replaceChildren(...note, ...body);
   $("updated").textContent = db.updated ? `Updated ${ago(db.updated)}` : "";
+  renderSources();
+  renderChart();
   renderSkills();
   renderLinks();
+}
+
+function table(jobs) {
+  const head = ["Score", "Title", "Company", "Location", "Source", "Posted", "Status"];
+  const rows = jobs.map((j) => {
+    const status = el("select", { ariaLabel: "Status" });
+    for (const s of STATUSES) status.append(el("option", { value: s, textContent: s, selected: s === statusOf(j) }));
+    status.onchange = () => setStatus(j, status.value);
+    return el("tr", {}, el("td", { textContent: j.score }),
+      el("td", {}, el("a", { href: safeUrl(j.url), target: "_blank", rel: "noopener noreferrer", textContent: j.title })),
+      el("td", { textContent: j.company || "" }), el("td", { textContent: j.location || "" }),
+      el("td", { textContent: j.source || "" }), el("td", { textContent: ago(j.posted) }), el("td", {}, status));
+  });
+  return el("div", { className: "tablewrap" }, el("table", { className: "jobs" },
+    el("thead", {}, el("tr", {}, ...head.map((h) => el("th", { textContent: h })))), el("tbody", {}, ...rows)));
+}
+
+function renderSources() {
+  const counts = {};
+  allJobs().forEach((j) => { if (j.source) counts[j.source] = (counts[j.source] || 0) + 1; });
+  const names = Object.keys(counts).sort();
+  $("sources").hidden = names.length < 2;
+  $("sources").replaceChildren(...names.map((n) => button(`${n} (${counts[n]})`,
+    () => { source = source === n ? "" : n; render(); }, { ariaPressed: String(source === n) })));
+}
+
+// Jobs you marked applied, per day, for the last 14 days.
+function renderChart() {
+  const days = [];
+  for (let i = 13; i >= 0; i--) {
+    const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - i);
+    days.push(d);
+  }
+  const key = (d) => `${d.getFullYear()}-${d.getMonth()}-${d.getDate()}`;
+  const counts = Object.fromEntries(days.map((d) => [key(d), 0]));
+  for (const t of Object.values(tracker)) {
+    if (t && t.applied && key(new Date(t.applied)) in counts) counts[key(new Date(t.applied))]++;
+  }
+  const max = Math.max(1, ...Object.values(counts));
+  const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  $("chart").hidden = !total;
+  $("chartBars").replaceChildren(...days.map((d) => {
+    const n = counts[key(d)];
+    return el("div", { title: `${d.toLocaleDateString()}: ${n}` }, n ? String(n) : "",
+      el("i", { style: `height:${Math.round((n / max) * 80)}%` }), String(d.getDate()));
+  }));
 }
 
 /* ---------- messages: cover letter, LinkedIn note, referral, follow-up ---------- */
@@ -431,7 +486,12 @@ $("restore").onchange = async (e) => {
   e.target.value = "";                         // lets you pick the same file again
 };
 
-["q", "min", "sort"].forEach((id) => $(id).addEventListener("input", render));
+// Remember min score, sort, posted and layout between visits.
+for (const id of ["min", "sort", "posted", "layout"]) if (prefs[id] != null) $(id).value = prefs[id];
+["q", "min", "sort", "posted", "layout"].forEach((id) => $(id).addEventListener("input", () => {
+  if (id !== "q") { prefs[id] = $(id).value; localStorage.setItem(PREFS, JSON.stringify(prefs)); }
+  render();
+}));
 
 /* ---------- views ---------- */
 function showView(name) {

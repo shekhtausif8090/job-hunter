@@ -28,16 +28,32 @@
   <section class="controls">
     <input id="q" type="search" placeholder="Search title, company, skill" aria-label="Search">
     <label>Min score <input id="min" type="number" min="0" max="100" value="0"></label>
+    <label>Posted
+      <select id="posted">
+        <option value="0">Any time</option>
+        <option value="1">Today</option>
+        <option value="3">Last 3 days</option>
+        <option value="7">Last 7 days</option>
+      </select>
+    </label>
     <label>Sort
       <select id="sort">
         <option value="posted">Newest</option>
         <option value="score">Best match</option>
       </select>
     </label>
+    <label>Layout
+      <select id="layout"><option value="cards">Cards</option><option value="table">Table</option></select>
+    </label>
     <button id="csv" type="button">Export CSV</button>
     <button id="backup" type="button">Backup</button>
     <label class="filebtn">Restore <input id="restore" type="file" accept="application/json" hidden></label>
   </section>
+  <nav id="sources" class="tags" aria-label="Source" hidden></nav>
+  <details id="chart" class="panel" hidden>
+    <summary>Applications, last 14 days</summary>
+    <div id="chartBars" class="bars"></div>
+  </details>
   <details id="linkedin" class="panel" hidden>
     <summary>LinkedIn searches</summary>
     <p class="muted">These open LinkedIn or Google in your own browser. This app never contacts LinkedIn.</p>
