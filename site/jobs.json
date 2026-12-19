@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-19T10:13:03.966419+00:00",
+ "updated": "2026-12-19T15:32:01.259034+00:00",
  "profile_name": "Shekh Tausif Shekh jalil",
  "jobs": [
+  {
+   "id": "2df74bd98d547c9f",
+   "source": "RemoteOK",
+   "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+   "company": "CrowdStrike",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+   "posted": "2026-12-18T14:00:12+00:00",
+   "summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. Weâre always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: CrowdStrike is hiring a Sr. Software Engineer on the Infrastructure team to help grow our global team of engineers focused on developing tools to build, deploy, observe, and maintain a f",
+   "score": 30,
+   "matched": [
+    "full stack"
+   ],
+   "missing": [
+    "react",
+    "node.js",
+    "typescript",
+    "javascript"
+   ],
+   "first_seen": "2026-12-19T15:32:01.259034+00:00",
+   "letter": ""
+  },
+  {
+   "id": "7b858e1f5f2ef8a3",
+   "source": "RemoteOK",
+   "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+   "company": "Motorola Solutions",
+   "location": "Latin America",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+   "posted": "2026-12-18T13:40:09+00:00",
+   "summary": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration thatâs critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future. Department Overview Welcome to Motorola Solutions. You'll join the CC Insights team as the product moves from pilot to general availability. The team is remote and spread across the US, South Africa, Brazil and India. We build a unified reporting application that combines several analytics products into one AI-assisted experience. Its core is an AI Chat that lets public safety customers query operational data (CAD, 911 call records, evidence management and more) in natural language and turn the answers into custom dashboard widgets. It runs on an internal Data Platform (Databricks and Azure Synapse) with embedded Power BI. Job Description We're looking for two Senior Full Stack Engineers to build features end to end across our Angular frontend, .NET backend and data layer. A large part of our roadmap is the AI Chat, so you'll also work on LLM-powered features: grounding the model in our data, tool calling, accuracy and explainability. You'll work closely with our Data Engine",
+   "score": 30,
+   "matched": [
+    "full stack"
+   ],
+   "missing": [
+    "react",
+    "node.js",
+    "typescript",
+    "javascript"
+   ],
+   "first_seen": "2026-12-19T15:32:01.259034+00:00",
+   "letter": ""
+  },
   {
    "id": "282a914813b1715f",
    "source": "RemoteOK",
@@ -126,12 +170,141 @@
    "at": "2026-12-19T10:13:03.966419+00:00",
    "found": 137,
    "added": 0
+  },
+  {
+   "at": "2026-12-19T15:32:01.259034+00:00",
+   "found": 137,
+   "added": 2
   }
  ],
  "preps": {},
  "news": {
-  "updated": "2026-12-19T10:13:03.966419+00:00",
+  "updated": "2026-12-19T15:32:01.259034+00:00",
   "stories": [
+   {
+    "title": "How to Turn Off Meta AI on WhatsApp, Facebook and Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oczZ6bmtFXzVxaDY5eG1CSlNiWkpBZ2szMVY0ZnRaaXdZSEI2Z2lHWmhTa1pLRGJhak5FdVdwWVRFNTRQUVFDNFV4dlZDSWhXWVdvTUgxV1BhLS0wa3QxSWhPNk5uR2RLYWc?oc=5",
+    "source": "Digital Boom",
+    "published": "2026-12-19T14:35:19+00:00",
+    "companies": [
+     "Meta"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Meta’s new AI video tool sends a signal to Meta stock investors",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSHdTWU5FeVplZGdsRHZHUURreVY2d09KN0IzNGU5SzdjUWNKSGNkNkNTTTB5QmZlSmpvdlVQNDBSejVHaFc0eWVrYTEtVFUySTk5S2VXaDVoRlQ2VGc3MEZnaVp1ZktwMmdmSldhOXZ6X1VSR3YxY0R4VVk0SWpuZDI1NEJnbzMxUTNpUXduSjQwdEU0eEFxZ2d4b3JjcGQ2U21ZZnVKUS0?oc=5",
+    "source": "TheStreet",
+    "published": "2026-12-19T14:33:00+00:00",
+    "companies": [
+     "Meta"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Funding & deals"
+   },
+   {
+    "title": "OpenAI says its researchers struggle to understand decisions made by AI agents",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFIcGNRaVFiZDFYQ2dpY3BuMkMtZkNHRHNoSUtFajlKRl9zNUt2TVc4bHR1TFZkQkdfNmtyaWlKWWIxcExPTXRWcGk5aUlfV3lTVnJfZGxZYTRwbnJJZU1EMFZhVVBBRWhHS1RRbDNQMU92LWoxNk5DSVFzSV9OODFMOVVMY3pUc012eEcwY2ZNemlpamU5VGtRdEF0M015UlRQdWRXV0RCODcyVWhLRVFDTzZDdmxCLTFuSTZOcmxhTElUMkVtZmdlM3B4TExm?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-19T14:31:46+00:00",
+    "companies": [
+     "OpenAI"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Research"
+   },
+   {
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcDBUWkVCTjE1NXoyRjZYTjdnak44NURzUk8yNVRCMzhvbUF0YzYwRnJ2RkFyRmVpdUY4VW5yMWF0VTZ0aktGRm41YjlTN2VCb3N1NmgyX3U1RXluS3VsUG96NGgxd2FvdzVJamRqN08tSTA?oc=5",
+    "source": "Interconnects AI",
+    "published": "2026-12-19T14:24:43+00:00",
+    "companies": [
+     "Anthropic"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Will the AI companion era make us better or worse people?",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQjJ5RUQ1eDdLSzRER2NlNEdZSUZDNHNuUVdrMmRfWjZsdVptbC1LRFBKRGx4YkQzLWIwcmg2RS1wM0pYbWNNWjNHYUU2U2RmSVpxa1A2RVJxRGZVQ1JvRVlndV8xa2JzcnUwZXNVT1VZSmpzZ0tRa2VEOHd0U0FkRWlzSVhFUFHSAYwBQVVfeXFMTTFJNFBSdzRUTzBTQ0FBOWRMaWdwMzktSkRZdmhmTW1fbXNLakdOOGdrOWE1TzJnMVNzSm82SUJRelpqcWVsZ1ZDTEZFQ1JBa2V4NjNvTmVTRTBGamFPTWNybGcxcHI4RktYcHo3NTRibkdldjNhTVNKVklPbVlfbm56a0xzUmVQUVBOQ2U?oc=5",
+    "source": "The Hill",
+    "published": "2026-12-19T14:00:00+00:00",
+    "companies": [],
+    "countries": [
+     "USA"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Meta’s Muse lands on Windows as the AI agent expands into its biggest market yet",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR0szR3ZBbDhOYlJ1R3BwRlcwNDFsQkt6YkFiMURhRDQ4NnBWbUt3bVpaWkd3N0VRTVNHNFpnWjdOZUtuSjBrR0RkX0J4Zy1TbUJVVUotUlh1bkRlMGVNQ0lJcEVLWm8tbzV4NmpkVW1scmdiRDVPMTh6WUdKeWJma2NOZDgzR1hYSUFaaQ?oc=5",
+    "source": "Yahoo Tech",
+    "published": "2026-12-19T13:18:36+00:00",
+    "companies": [
+     "Meta"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T11:29:33+00:00",
+    "companies": [],
+    "countries": [
+     "USA"
+    ],
+    "type": "Funding & deals"
+   },
+   {
+    "title": "Smart glasses vs other wearable tech: Biggest differences to know",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEI5V1otNlhOM1hiQnAydHpWZ0EzSm9nbk40VGI2Tk1BSk9oSWs1TlJoUWhXUmJ1c2RhYzdURERpUXdoX1VZcUV5NkV3RENfR3ZVeEthZEJWNkhsWnI5LThncE5saHZHMjRMS1ZzMnpOeHcwWDVRU0M4SFNZcnZvNE9kNzE?oc=5",
+    "source": "www.meta.com",
+    "published": "2026-12-19T11:15:36+00:00",
+    "companies": [
+     "Meta"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Anthropic announces price of $83 per share for IPO",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-19T10:46:56+00:00",
+    "companies": [
+     "Anthropic"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Launch & update"
+   },
+   {
+    "title": "A $400 tire blemish? Hertz's AI scanners face scrutiny",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzh3ZGE4TlZjS2pjeURqWlRkN3ZpalJWaFptdTlHcTQyLUhUNnZOa2I3eThkeUxranlYN0E1aE9mcEh4bW1nc05MOUhjRk5qWl9QTEpqRWtPQ3BRcEZFMHZYcGU4eTl1RTdDMi15X0kyQ0M1bjdyZHh0WE13TzhzMW02UlNKeGU5dmJBazB3VG05dGdIQnZ2MU9id292QzkyWEhlUklEcw?oc=5",
+    "source": "USA Today",
+    "published": "2026-12-19T10:05:00+00:00",
+    "companies": [],
+    "countries": [
+     "USA"
+    ],
+    "type": "Other"
+   },
    {
     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
@@ -147,15 +320,39 @@
     "type": "Other"
    },
    {
-    "title": "Smart glasses vs other wearable tech: Biggest differences to know",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0lXRG5aRm9VUGdXR2VIM0RKWkdSWkdWdTN3MGQ3VklOQWo3MlBpT0xMUkpTZTBMLUprbVRkd3RPd1JseWZIQWg5T2JrN1VjUG9NemYtYklRTWNnZEEtbjRibEhiNEdHek83T1hSQUItWm54MVRDcDdCMENYb3A0S1V6Qk4?oc=5",
-    "source": "www.meta.com",
-    "published": "2026-12-19T09:17:47+00:00",
+    "title": "Leading Google AI researcher resigns, warns tech industry risks an ‘AI Chernobyl’",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORTFPVFFyeTNBWEt1YzRiNEtUQU85ekhGWkVVLTNGNUdkc2N5NUNfcV9BQ19DeV8yeV95bGhQZDZKdDMyQldiVWhxcjZOWlphLVFNY1RLRjM3RE51SkVjdzJCLVlYdWpzVE8xZ1pWaTBnRllDeTczOWhYZUtXRDE3eTdlS29sZ0xDRmdDZFJIYTNuOVJDOTcteV9Jc0FwdFphaUNyYjZ3TmNydXotYlHSAbMBQVVfeXFMTlNsZnVWX3l1OU1ZbEpvZy02T3VrSEFKVDZkd2NOT1VtOEl6UDZ4RGxPdG9WQlp6SFBUVVJDdWVqcm9YWVZaQm9iWXRlZ0pCRGhLWWs3SE1CX25RWkhKaEd3TTZTTzVVWWZFRjdRN2NnZE44aUp1S3B6UFJTYTZ3UVVZVG83c1psUy1kRHJab3dxQ0ZYaWRLbTRQR283aUFuQ3oxdlgxSmsxRHZJSFJsODlsaG8?oc=5",
+    "source": "The Times of Israel",
+    "published": "2026-12-19T09:25:19+00:00",
+    "companies": [
+     "Google"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Research"
+   },
+   {
+    "title": "Govt to question Meta over WhatsApp block on rival AI assistants after Muse launch in India",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iRTd5RWp4Mm56RmV4dEJJeEQ5SU0td2h4UkRSTFRGdXlsd2NBTGhLbXhXRWRtVHhaTzZlSnpWMW5iZnUta2RaUW1RMWk0VWtwSlpkd1Vwc0xzUGt6MkRhVkV5bW5RWWhqX2RvNU1OYWlHNkRfdzkzUldDTdIBgAFBVV95cUxPUnZidHp0Skp1cE1QZ0JvTFhOWGVjWVh5MUlQZG1Wc0tQYWljMlZkdWNsRmEyU3l0YUhfbDVNMHB0S2drbS1JekVqeHJvczRJUVVHTTFYT0JoSjV4TE5QNl93bWRCYldjanRkajJCTmIwLVh4QjVuQXdCalNyUl85VA?oc=5",
+    "source": "ThePrint",
+    "published": "2026-12-19T09:15:00+00:00",
     "companies": [
      "Meta"
     ],
     "countries": [
-     "Global"
+     "India"
+    ],
+    "type": "Launch & update"
+   },
+   {
+    "title": "US mulls AI role in air traffic control: NYT",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUi05cTRqT1dKeC03a0szQ25xeHA2RW9MajZKNW1SQXVPaHlfU0VFSXJVaXpSTXl1MmRyRHoyM3B0YmpnZEs2SjNjZFdDeEg1ZDREY29CeV8wZUVLa2VjYVF1aEt5cFFsQ0ljYURrUVR1b1dOX1lfeEl5N3c0SmpqV3ZaTDlib0lsMi1HSmhKd1VwVW9C?oc=5",
+    "source": "France 24",
+    "published": "2026-12-19T09:13:33+00:00",
+    "companies": [],
+    "countries": [
+     "USA"
     ],
     "type": "Other"
    },
@@ -167,6 +364,20 @@
     "companies": [],
     "countries": [
      "UK"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Four States Sue Anthropic, OpenAI And Others To Halt “High-Risk” AI. Here’s The Legal Case",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVN0SnVhR201M01qeVpibUlaWnhpWkpmaG1HRTRqdzdRM3dNblcwN2x6RnF6SWtiS1J0WW9xRjlVT1JrcVNjd3c3ZktPb1R6eW5UWHMxOVB4TDU4MkxYOGtYZGlYWjA2VWdobmVhSnBReHNlVDZoMGg2d1N0ODR2Q1NremRwTWdaRzNnUVFXR3NFbFdnVlgtdmJ1TEFRQ3RvU2lZSFhKVzhEMTFIVXlpSW5VNXhxbkNIbmZSYmZiQkg0SXdlRDJqMUlMNHJvZDFqb1N4ZnNn?oc=5",
+    "source": "Forbes",
+    "published": "2026-12-19T08:33:41+00:00",
+    "companies": [
+     "OpenAI",
+     "Anthropic"
+    ],
+    "countries": [
+     "Global"
     ],
     "type": "Other"
    },
@@ -219,6 +430,30 @@
      "Global"
     ],
     "type": "Launch & update"
+   },
+   {
+    "title": "Second Google engineer resigns publicly amid AI concerns",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+    "source": "AP News",
+    "published": "2026-12-19T07:02:00+00:00",
+    "companies": [
+     "Google"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-19T05:49:21+00:00",
+    "companies": [],
+    "countries": [
+     "USA"
+    ],
+    "type": "Other"
    },
    {
     "title": "Anthropic expands Claude safeguards on AI research",
@@ -317,7 +552,7 @@
     "title": "Meta's AI ambitions circle back to advertising",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
     "source": "Axios",
-    "published": "2026-12-19T00:09:24+00:00",
+    "published": "2026-12-19T00:10:01+00:00",
     "companies": [
      "Meta"
     ],
@@ -440,6 +675,19 @@
     "type": "Other"
    },
    {
+    "title": "Brookhaven, Microsoft Hackathon Yields AI Agents for Synchrotron Data",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1BWQnFaWTRod0NWY1U4OHd5ZDF1N3pEMDc3aFAxNGp3eEp1bmNJS0hBalNzWEtSbWVaLWtNUUVQU0hJdHZwR0xDVmpfNElpUHZLVWtzdUkta1JwTUd5TXVWWTd3MWFuaFZ1X3NIT0hUVThRUGZ1bEpILTJlaWRtVlY2eWlsWEpmZFBVQ0FGVE1zY21aQVZJ?oc=5",
+    "source": "ExecutiveGov",
+    "published": "2026-12-18T22:26:19+00:00",
+    "companies": [
+     "Microsoft"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
     "title": "Brookhaven, Microsoft Azure Test AI Agents for Lab Data",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1BWQnFaWTRod0NWY1U4OHd5ZDF1N3pEMDc3aFAxNGp3eEp1bmNJS0hBalNzWEtSbWVaLWtNUUVQU0hJdHZwR0xDVmpfNElpUHZLVWtzdUkta1JwTUd5TXVWWTd3MWFuaFZ1X3NIT0hUVThRUGZ1bEpILTJlaWRtVlY2eWlsWEpmZFBVQ0FGVE1zY21aQVZJ?oc=5",
     "source": "ExecutiveGov",
@@ -472,6 +720,19 @@
     "published": "2026-12-18T22:19:44+00:00",
     "companies": [
      "Google"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Launch & update"
+   },
+   {
+    "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTk0VGtVdDJDdElzZEVrYzNjTWxFSktLVlB4Y2NBQll0eFBzWHlYdlk4SnFZOVdRVXFsdUFUNnppZTlOUHRkWGRUQkxORXU2aWxFMnlMbHJQWWduR0pWdVRUVXZqZFNIajJsMDc4UGw2QUdPSUhLaW1IUGxVc2RVU1BZMHNDLWgxcmNUeUQxRllaOXpkMmctazJNVQ?oc=5",
+    "source": "CNET",
+    "published": "2026-12-18T22:13:58+00:00",
+    "companies": [
+     "OpenAI"
     ],
     "countries": [
      "Global"
@@ -547,6 +808,19 @@
      "USA"
     ],
     "type": "Other"
+   },
+   {
+    "title": "Meta releases Muse Glimmer 1.5 for local coding and ai agents",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjhfb21mSVRuZUtFNU8wWjc0RHJfQTBLWmdqc0ZxeTAxb082ZDB2WERESVJJMmNodGZVMDBLa0NZZG5seTVsM2ZoQS01eG1IWFhtTlc5aXUxVFpDT0lpWWt3RzhldnVSTWpEY2RSb2twTWtQZjZ2Uy1qTnFvQ0NVcjVvclc5SVR0d2R3b3RKLThaaWhZZHR4bA?oc=5",
+    "source": "TestingCatalog AI News",
+    "published": "2026-12-18T21:39:35+00:00",
+    "companies": [
+     "Meta"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Launch & update"
    },
    {
     "title": "Cut AI coding agent token costs with code graphs on Spanner",
@@ -733,6 +1007,32 @@
     "type": "Other"
    },
    {
+    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92cW5rc3ZoWVlGZ2xpVWhDM3Nzbng3aTBnVkstYlE4U1RVeWJmMm9TMnRBZ1c3aVpkeXBqZmd2NktFS05LSk1hTDVmOGRhOWVsZmxWZmZ2ckFPcEowNmJuVkdSakVaVDRwelh2dlNuU1N2aDk0bVZpMElYYWjSAYIBQVVfeXFMUDk5Zk5NWHptdllIZ05nbi11eUhkaFhaTWs5T1ZpcVBnZjlVVlBKbzI5N2pDZmVHc1VGWWFwZTdIMEkxU3RucUtGUl9BYWZwMDRuT1pPSlI4UHlSTXMxTXN1dkN2T0NfbWxwcmdiaXQyNzJtZ1Qxa3NYLV80WHBrYU9hZw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-18T19:58:58+00:00",
+    "companies": [
+     "Microsoft"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aN01xS05RaDVmX2M3YlR5cGdHdHA0dTZkNWFtWGpSdXJ2SC12M3hKRkhKQ1FFaGFHNVNPbGpTQjZpd2cyN2VhN195ZVVvNGhmVzhxeG1kMHo3MlFmekVtdHBNclBNZm1jTXRjYXlpUC1DajJKUFg3TnhUQQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-18T19:55:40+00:00",
+    "companies": [
+     "Anthropic"
+    ],
+    "countries": [
+     "USA"
+    ],
+    "type": "Other"
+   },
+   {
     "title": "Microsoft Accelerates Hybrid Cryptography Migration, Citing AI Risk",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclpxYWZiLXlHR2JMZndxbkRyMGdQN2pLUEl5MlN6djBsYTFtWFM3XzhqdG9hUFBQOGNVbmJmWVpoT2hNYmhVbVhvNjdlWDBTbWhQRnBEQ01jb3huaE5jSWJFekRlTmFCYnFTWXFKdTRNNmhGdmpJZ0NZd3NKOGt5Q3FsTHJkNnotMWZFU3dWSDhWQQ?oc=5",
     "source": "Unite.AI",
@@ -873,6 +1173,19 @@
      "Global"
     ],
     "type": "Other"
+   },
+   {
+    "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5",
+    "source": "The Decoder",
+    "published": "2026-12-18T18:34:29+00:00",
+    "companies": [
+     "Google"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Launch & update"
    },
    {
     "title": "Microsoft’s $9.7B AI Partner Clears a Texas Power Hurdle, but It Still Needs to Find $6B",
@@ -1183,6 +1496,32 @@
     "type": "Policy & rules"
    },
    {
+    "title": "Meta AI Token Budgets Start in January; Amounts Unknown",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0E3bllCYmNMRU5QSnd3Rkp3NlQtd3h1RFdsTGRxbGU2cFRLUmlJTnNkd0xOdmNlVzdsVW8yLXNmVHl6ZEZjcV9xRDJxV0lqVUdmbnE0TjVLY3ZNYmtJdnNEeXJ3TFozNHdZRGF6VjF5NWlxS0JBWTRZbHM4eTgzY0pQZXZ4VTA2OEdzbDlaOWM2QlFLcy1XWA?oc=5",
+    "source": "shattered.io",
+    "published": "2026-12-18T16:07:58+00:00",
+    "companies": [
+     "Meta"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "Anthropic Stock: How It Kickstarted Another AI Rally as Sandisk and Marvell Rise",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmpLNkxkdFFncjRJYzJPN0tQSkRHQ0dMRU9FU3c2Vk1QbUgwalpSbnlrTTRVRHhuM2hLRDFVVzdtS0o1S3NRaVVsVHFBeUU1RWp1bkFmUEhpanpRbmY2dDZ0TzBLRF93d0ZxekRUcFNVOUFCVUx4MEJwZXQyY0I0a3Z6c21XQno5SHc?oc=5",
+    "source": "Barron's",
+    "published": "2026-12-18T16:07:05+00:00",
+    "companies": [
+     "Anthropic"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
     "title": "USA: State attorneys general sue AI companies over safety concerns, seeking to temporarily halt training and release of new high-risk AI models",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbXl3T1dyLUd6YjFxekhtcnFMSUk4Rk9rbjdKVVhHaUtjVVMwS3liUlNselZHYnl2Uks0M2s1bGJkamRzaWdlZ3VxMXhQMllSY01HLWtWbENLcHdpbHBIOGhJV0l1R1JYQmdpcnJIN2U2ZVd4clNoUmpHLWg1YkNlUnBrNlZxeUFzV2Q0VTlld1NBVVdIcmJnbmk5aTAtRnoteXZLWExjZEltbHhRNk0xZnRYemFvTGZlRkE?oc=5",
     "source": "Business and Human Rights Centre",
@@ -1491,7 +1830,7 @@
     "title": "Forget sending AI agents off on errands. The next big shift is working side-by-side",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUk1PcDZLVVNZSkpYOURsM3F5VFY3c1R4d1NfdDBJY0h4NmxHWjMzLUMwWnZZdldMY0w4R09BU09IY3JKSktZTDR0bllfV3o3N0FGcFNCd01ROTZsdXFWeHE2TS1wSWoxVllMOFVodmFhSDdXLWJRMVU0UQ?oc=5",
     "source": "Axios",
-    "published": "2026-12-18T14:00:19+00:00",
+    "published": "2026-12-18T14:01:19+00:00",
     "companies": [
      "OpenAI"
     ],
@@ -1521,6 +1860,17 @@
     ],
     "countries": [
      "UK"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "US power grid giant warns of mid-2027 blackouts over AI demand — ‘controlled customer outages’ could hit Washington DC region without urgent action",
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOE5yZmJOM2NBRDlnbEQwVkJ5cW5MQWlqcEZGTndoZmFGeWFDV19ydkZ5QzlQdzYyZU04bFVzcUlHd01MVUNDNExJOTVsbmQtcHZocDVMU0NzWU5kMzlOcjRsOHpRc1hzRmdTWGw5NzVqSmlyMjRQSzlYMXgyTnVTVld0aS1wSXlyZWN6LVZQbENMdy1QdXJaSmQyZzJ1aUEtUDBVOW9rV2piLVZJU2czRnFYUWQ2Z2dDZ2x4YW5Za0dqcFFVR0w3N1BDbktaZzItMjl1UUFzSHkxVnBVZkhkSm5ic3JQSU1ncjc2NFVyRnlLX0J0dEdPQ2JmTnBwS0tWQnhMVnRIbFFadVhJZHN3TEZaeXJldTJWUmNXWWVn?oc=5",
+    "source": "TechRadar",
+    "published": "2026-12-18T13:31:05+00:00",
+    "companies": [],
+    "countries": [
+     "USA"
     ],
     "type": "Other"
    },
@@ -1880,6 +2230,17 @@
     "type": "Other"
    },
    {
+    "title": "VISTAR Scheme: How India plans to build a future-ready, AI-enabled statistical system",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdWVwVGI1MF9qeW05MWNpYzl6c0dua255OG9KVmtmbDNtMEJyZ2FVSWpGdU5IcWpRZkRnZ1oxLXgzLXFlSWxBMXJ6VXRQcUZfZHUxQ1RaQi1fajZXRVdpNmVKOEpJMXJFSWMtVGc3dVkwOFJwbHdwN21Jb29WUjlfQXB6M1kxX3UwNERZYktRSS15dFJkUDl1SHBpb1pVUmlXdDV1OThQVndaQWs4bHJ4YXBFNmQ?oc=5",
+    "source": "DD India",
+    "published": "2026-12-18T07:13:57+00:00",
+    "companies": [],
+    "countries": [
+     "India"
+    ],
+    "type": "Other"
+   },
+   {
     "title": "Anthropic offers $100m in grants to test AI-generated biology",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1M01pbWVpYWM4YnlPZUstbjQ3WHpkSFRqcTU0UUlveS1NbUg3aEx4VXVLUlJFMXJGSjEtWjk4OW00SXliRlRybEtpZHdvOFYxajZqY3I0RnBweTg?oc=5",
     "source": "BBC",
@@ -1913,6 +2274,19 @@
      "UK"
     ],
     "type": "Other"
+   },
+   {
+    "title": "Exclusive: Anthropic CEO calls for stronger regulation of AI",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnFDeXdUaGRRY3FzRWFMbVpRbFBrVXVhOHNDWDRMaFQ1T1kzclBENEtWa3R5UDBDQktzb3Z3N0FYUjJsejBwZUY5eURuejdvaFg4eXJrSndRLWdvTGtDcVdwOFdXeHZlVWo4eXJDc3ZGWlg0aTZwak1ySWwtS3hkSzNmdVR3MEhGXzdGRDRjV3dpMzVTOFhDX0o1Z3FBSDBqamfSAacBQVVfeXFMTzVVZEpXZk9NbHhzV241am1weGozclJlMUV6WFd1VFFQSnhoLXhibFlnVnNQaGRsUm5QNjFtT2F4ZXdQUk9BN0VCbHgweEUySVhkMjRHZDROSmRoem1FUGwzTXVVd2wxZWkycDdWZld1RW5JaFJJd0tQMkx2VlkwNG9wS3Z6blByVkFpLV9lbEhjMjNSTDdoQzROTDhPbnlGbTdlRHJIUE0?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "published": "2026-12-18T06:51:41+00:00",
+    "companies": [
+     "Anthropic"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Policy & rules"
    },
    {
     "title": "Deloitte India survey 2026: 81% of tax leaders prioritise AI-driven data validation",
@@ -2246,8 +2620,8 @@
    },
    {
     "title": "Trump administration begins tracking how AI is transforming the US economy",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbF85VDJnMllTNEhvaXN3ZDdOdG9wWmpSUG1EdXhCZk9HVmotdjI4WXAyRmdnakNZWnNnZUpaM2ZoOWl0a044R2VIUWt0Y3NnblFTRV83cHVwLU1CcVlxZDZTOF9sUWJHX2xXV2Jjb2huNGtwZmpxTHZySi1oLXlEdG5ESXE3STRWME1BQlVmOWxtdWJRZXA3Q0dCdGx4YTd2Z1l3eWp4ZjhyZkXSAb8BQVVfeXFMUDdoSTFPZVpveEtiUWhBU3doejBKQVA0OGxscHFRYXd1bXkzV1ZNU1Bob0dHR0lxRU82M2FwcnFJVEwyc0piYVpjX2FTSzJGdHZpOTV2TVMtbDlaTzFOaUdsZjdvQTBkNXhyNmZ1NjV1QkZDNlZlN3d2WHRyemk3WmFTTnJlMXBGdVloT1VjM1IwSlBJR2w0a3BNdHFTaDhuZld6OE93cHlmOV9ialVNYXYweFhjbTRvRGZjOS1KYmc?oc=5",
-    "source": "WMBF",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYmtqamxUNVh5YVRsbmFLcWM5MTFyVDllWHNDYTR1Skh5MkpUaGNremhLQWxyUzI5cDhObVYxWC1YeUc0SlpadjJTZDhoSjhKZWhmd2htYVJWYVE2X2Q4QnUyRC1MSG9fSThYUnUzSWZWa1pOUkNNQno1cDFGSXFzT0d5bTVUc3p0UmVjaXFNeDZHTzdBNVlRSWFfS3cwN2R1YnF3ZEwwc9IBuwFBVV95cUxOc0F6c19KejNjTWcwdk4zYnl3TExKaWZiOEdPLXdwaGlpQTZVeERSaDlFWDNpSnNjQndpLS1RbDV2YzhyRUZvODdmUS1WbmlyMHpONHdRN0l3MktjY1J0U2JGb09BakVjMEtPZmpaU2ZfdXlKV2tGM0V3cG1ETzdNUFRNR0ZuLXVxWlA5UHpldTNITXB2Q0EwQlJ3VlFOT3c3SjFmSUdzcFN2czlKTVduc0Y0dDJQazE4dTg0?oc=5",
+    "source": "WIS News 10",
     "published": "2026-12-17T22:41:00+00:00",
     "companies": [],
     "countries": [
@@ -2347,6 +2721,19 @@
     "published": "2026-12-17T21:34:00+00:00",
     "companies": [
      "Google"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Other"
+   },
+   {
+    "title": "AI adoption in Serbia: Turning technology into economic growth",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGeWNyMDFEY21MSDVVR2VNb1lra2RuZTE4S1VFZzBZUVhudm1OdnM0aG5rRGNNWjdFZkVDcTFJeWsyX1VuaVF2bmdwcWNUdDRxbGpBaXB4VDBOQzVTelZNd1Bjc3JHTHdTaGh1TmROeXRWS1duVlROd2tB?oc=5",
+    "source": "Microsoft Source",
+    "published": "2026-12-17T21:26:49+00:00",
+    "companies": [
+     "Microsoft"
     ],
     "countries": [
      "Global"
@@ -2792,24 +3179,11 @@
    },
    {
     "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2ZlNEZNMDJ3Q3NEUWlkd3h4Qm5pbHZramhMNllSeXJSY0E4TW1GeTVkUDFiR05mY3BOVm5GTjJ6MzhiSWJ6ekxUZWdSRExpcVpOZklKeTBCMUZ6ZktiUmdiWWFmNUhWOWxab2Z1WkhMWE4zSjcxNEhnN2duTjFTd3JWaTdnLWdnN0tianlyb18yQUhSVVV1Z1d2V0M1V3lqXy1NMjlKb0xQRmZaSjZmdVJwRQ?oc=5",
-    "source": "24/7 Wall St.",
-    "published": "2026-12-17T18:32:00+00:00",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHVuVXlyVEw3UGRKRnNCTDQ0ZG1QdE9EZzNjUFNKUTVpRVVPX1puYS1Ba1JRYUlWNHRIajlLZ3B2LUFRR3hCNllkaTJBSWptZkZ5VWNKZkhMa0ZTcGh3WVFVNGVWbzVMU0xrTkVVTVhJcUFOVDZlbUVBSUJxZ0NYY0RfYjdjNTJLRkZKOHFiRWxaR1VvSEEzUXdxaw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T18:32:35+00:00",
     "companies": [
      "Meta"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Anthropic Stock: How It Kickstarted Another AI Rally as Sandisk and Marvell Rise",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYmpLNkxkdFFncjRJYzJPN0tQSkRHQ0dMRU9FU3c2Vk1QbUgwalpSbnlrTTRVRHhuM2hLRDFVVzdtS0o1S3NRaVVsVHFBeUU1RWp1bkFmUEhpanpRbmY2dDZ0TzBLRF93d0ZxekRUcFNVOUFCVUx4MEJwZXQyY0I0a3Z6c21XQno5SHc?oc=5",
-    "source": "Barron's",
-    "published": "2026-12-17T18:31:44+00:00",
-    "companies": [
-     "Anthropic"
     ],
     "countries": [
      "Global"
@@ -2865,17 +3239,6 @@
     "companies": [],
     "countries": [
      "USA"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "VISTAR Scheme: How India plans to build a future-ready, AI-enabled statistical system",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd29LaC1UT0t6RmF6SS04LVBzSG9Xc0k5dG9ENFlVakhfOWxVVm5OQVhVWVAtMUdsT3hUTklDMjdVLThVLUQ3RGswcWxWbUpSdFMxRnlJcHFuVzdwdG54c3BjOTJUN3RrZ3J1OFdaZmhubml2QV9sZUhHQVNFSnN0UksxaGtJV29EeGQ1S0tuRFlmclJ1cmRCcHBmeGFmMkNkNEFWLUJWbWl5aktzZkE?oc=5",
-    "source": "DD News",
-    "published": "2026-12-17T18:19:05+00:00",
-    "companies": [],
-    "countries": [
-     "India"
     ],
     "type": "Other"
    },
@@ -3183,19 +3546,6 @@
     "type": "Research"
    },
    {
-    "title": "Inside Track - Deployment by default, governance by design: Using AI to speed up feature releases at Microsoft",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRFJWd0dSZGlPM1pxSERqWkFLeHVIRmJqZkowenI2Uk5WVzdSWlViQXlDcEZubm9oZUwzQ050emNkaXFnbWhuanNqcWsydzdCbG1ZN0FMUU14VU9DbXJBZFF3YjNtb0V3WEQzRXRqVVhaZ0I3RFpXaldsb2NWazByRm5fM1RhWGdSM3p2bUtMSVlYLVJzRWFpd0l2bHE2MkQ3dFFCcmMwa2ZURGI3WUUxOWZvb0pGaTNCTnFYYk0zQXNFTnFqTUQwaE02dWJMVEowSUNZ?oc=5",
-    "source": "Microsoft",
-    "published": "2026-12-17T17:00:00+00:00",
-    "companies": [
-     "Microsoft"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Launch & update"
-   },
-   {
     "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDNad29qbWx5UmEyeFYtdmxKazNMbHowR2ozZ2xNZmROZnVUZ2psbmNvLTdVbEMxSlpESUpLZXpqVENuTGZGTkVscW14cGRtR0o1M3AzWGFDVUpZZXo4UTZyVE9XMW1TTU1CNnJ4N0RPYjhidHJjRFZjamRFWm1JTVczRnhPUVFJYXE4ZEt2dnpSZFRGRFlEYUozUHdaWmNqRVo2aWQ3Unkyak53?oc=5",
     "source": "Microsoft Azure",
@@ -3207,6 +3557,19 @@
      "Global"
     ],
     "type": "Other"
+   },
+   {
+    "title": "Inside Track - Deployment by default, governance by design: Using AI to speed up feature releases at Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRFJWd0dSZGlPM1pxSERqWkFLeHVIRmJqZkowenI2Uk5WVzdSWlViQXlDcEZubm9oZUwzQ050emNkaXFnbWhuanNqcWsydzdCbG1ZN0FMUU14VU9DbXJBZFF3YjNtb0V3WEQzRXRqVVhaZ0I3RFpXaldsb2NWazByRm5fM1RhWGdSM3p2bUtMSVlYLVJzRWFpd0l2bHE2MkQ3dFFCcmMwa2ZURGI3WUUxOWZvb0pGaTNCTnFYYk0zQXNFTnFqTUQwaE02dWJMVEowSUNZ?oc=5",
+    "source": "Microsoft",
+    "published": "2026-12-17T17:00:00+00:00",
+    "companies": [
+     "Microsoft"
+    ],
+    "countries": [
+     "Global"
+    ],
+    "type": "Launch & update"
    },
    {
     "title": "Anthropic’s AI agents make tens of thousands of possible biology breakthroughs",
@@ -3426,6 +3789,17 @@
     "type": "Other"
    },
    {
+    "title": "BHASHINI reaffirms commitment to inclusive language AI at Korea-India AI Dialogue 2026",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWcwMUJua1VUMTludWdjU3N0NEtkS19XOERrWThlNU10TUNfc3FLejkta3BPR3EyMjhieFdWQlh4UXRTOUd3dTVXUzlJODl6LUdjWERwMFNnREJGRlNKNHVJNUxLeVZtRThPQV9FM2VwRFJfT3JSMV8xM3RLaGhrLWpqWlF1LVoxd1I0Z25YdmoyVThuYmZwUWxvVDlQRXBzOGFrMzJNMDBsVGt2Y0RhbDloUmhNVEFLdVNvT0R3OVRPeUJCTEVmaWhycUxISEtDRzNZaFItWm5BRE5XRTBXbXoxVW01VDV0NFdVVmJDdDd4d9IB9wFBVV95cUxNTy1UTE41clN2TmFZamozWDRURzZIREVKYTRwWDB1OUZkR211RjJVRzFsRjFaRTduNk01eF9SSXRuQmZHQUxBYmxyOV95ak1xRXNNN3ZwdmluYk5XcHhpbHdnRDQydEdtTVY0TmdMY2NseHVEZkJBS0ozVkk4TGNTcTg2MGxPTFcxanlNSExGQThCRWNKa0toZnJ6ZlZ2QmViMDBrSlM5VlQ1bmZ0NmZWRlBJYkhjZDBBa0t0SVhiLS1RcjJKZVNWMlVvYmdoT2t5bERaZGJIY2paOEdqWXdTazBlWGk5TEJ2Sm1HZGFjX09hWVhtTDdF?oc=5",
+    "source": "ET Enterprise AI",
+    "published": "2026-12-17T15:57:57+00:00",
+    "companies": [],
+    "countries": [
+     "India"
+    ],
+    "type": "Other"
+   },
+   {
     "title": "Cyber attack chaos, rogue AI and boosterism: 2026 in UK tech policy",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT3o1ekhOWU15VlhIY2tkdnZUcHRNXy1LS2FMQW04UFpFUmRuckxWaU5mRVRVcGFDMjZCNDQzVDl1Ri1RQ1RqblFzTmozRGNrTDM2dXBSQzhCcUFNcW5rS3pTZTk2eDhXYmw4b0NuS040bFRqV3lyOFdoSVJoek1uUklMVXYyMzdkaGR6SWZoX2RoR0xjN3lFRXdiTDI?oc=5",
     "source": "openDemocracy",
@@ -3446,6 +3820,17 @@
      "UK"
     ],
     "type": "Policy & rules"
+   },
+   {
+    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-17T15:41:47+00:00",
+    "companies": [],
+    "countries": [
+     "USA"
+    ],
+    "type": "Other"
    },
    {
     "title": "OpenAI Delays Reveal of Its AI Device as Interest in IPO Craters",
@@ -3529,333 +3914,9 @@
      "Global"
     ],
     "type": "Other"
-   },
-   {
-    "title": "Amazon, Microsoft join AI pact after cryptic remark from Trump",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1ByLW1PM1dYb0syWXVPZXpUcTZsckxRbHFIM0JENFp2NFA0VWd3b1diWHFaRWxHa1h1Q1NRR211WEliZllJZ2J1T3R2NWU2SWZ5c2UxcnBPVzRvRnRJT01OMkp5bDFOLThrUFhnSjBicUdVU21KaGFGd3l0SHAzaDQxbnRpVzNKblUyeTRQNEdScXNIWDNMWjJFc09YOGlKMEgtQTBqSVhYUQ?oc=5",
-    "source": "The Seattle Times",
-    "published": "2026-12-17T15:14:44+00:00",
-    "companies": [
-     "Microsoft"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "UK Christmas market sparks fury among visitors over ‘catfish’ AI ad",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1BDUVV2UVJQOWZRMU50dFpvNDBicjZ6R2daMTFYU3NlWkJ0UThnUlFNMkVRUDFYZ0VETmJ3Ulp6SHBoT1RCTTR3SWxuOW4wc0R4RDJtYVh0SVpfT3FfajBUV3JBWkp5TGJFTlc1SmdiSS1xa0N2Q01IVld0NEwzcS1EWjBlZ1I3Wm9WRUFjZkt6cUluazZKZ3dyU2gwNVJNZEhNYmZhaGktX2hKeVJVTGoxSQ?oc=5",
-    "source": "The Independent",
-    "published": "2026-12-17T15:10:00+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Brookhaven Partners with Microsoft for 'AI Hackathon'",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFFEVmtxWHBtM0Fnd3VuVVNvcnpRNWRqR3VnRmwybURFMWZqaW8yVjQwZVF2clRWclFzOFA4bFBLQ1JMRFZlYkhCdkczSDVEQWdqZ3lKWFgwYzdkYXdsdVRJU3VRX0NxLWx2dlhqb2Zpal9lM1k3QXlJcDAzQy05emliV1EzcGczZm1JYXdMNGtKQ3ZTLTlnZ2130gGaAUFVX3lxTE1MUURWa3FYcG0zQWd3dW5VU29yelE1ZGpHdWdGbDJtREUxZmppbzJWNDBlUXZyVFZyUXM4UDhsUEtDUkxEVmViSEJ2RzNINURBZ2pneUpYWDBjN2Rhd2x1VElTdVFfQ3EtbHZ2WGpvZmlqX2UzWTdBeUlwMDNDLTl6aWJXUTNwZzNmbUlhd0w0a0pDdlMtOWdnbXc?oc=5",
-    "source": "Newswise",
-    "published": "2026-12-17T15:10:00+00:00",
-    "companies": [
-     "Microsoft"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
-    "source": "The New York Times",
-    "published": "2026-12-17T15:06:14+00:00",
-    "companies": [
-     "Meta"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Google is tightening the rules on third-party AI agents connecting to Gmail and Drive — here's what you need to know",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNejQwR3FKOGNaSTMzMnRfdlozaFAzOE9fVjBMZWJWQ09zT0hEa0tTZExaVFZlM2M4Ny11X3VCdXpfS0dETkNMOGlxX08zNGFjX3RoMWRsRHRDaWNGcjZBWXZxcGxibUQwTmpDNDQ2Szl5RnFEYTRQSWJJNWZ6c2hjeTA3Ul9pRlRZdUhUczdXeXJlSFdkSlc2VEZwY3NNRTZXeWtTNVlPZDVLcXZfVmJXYzVDMm5nMlgzODU1TTB6U2NELUFpNnkyWC1SXzBnQ0dqeTJOMmZucGZISm8?oc=5",
-    "source": "TechRadar",
-    "published": "2026-12-17T15:05:00+00:00",
-    "companies": [
-     "Google"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans | The 10-Point for Dec. 16",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYi1EdUY0bm8xMjh2MmhoTWE5SThfbG9iMWFlTXRhcHIzTFhjY0xINlVJak54aUQ3aGhtaUNSZ2hkalBTVlZWaTllcXU3eVAtZDBfc2N1YTNmVURRNUZ5eXB5eENYTHcyWElmc2RzNWdCdlNCZnlWNGxhZ3lwVGlQSWR2SndmT1NnWWNLNUpKQ3lfUTNNb2JLeFJiUWgySkJoSU1kcm1SNWRadFZ4b0I1SmZB?oc=5",
-    "source": "WSJ",
-    "published": "2026-12-17T14:51:07+00:00",
-    "companies": [],
-    "countries": [
-     "USA"
-    ],
-    "type": "Policy & rules"
-   },
-   {
-    "title": "Google agrees to $1 billion fine for requiring AI search for children",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqS2JZd3EtZkdqNnF2QTlCWG9XN3ZtSldNV0trSDVLRS1rZER0ZnU5b0M4NUhLakpxcVRDcExyUmZ4cU82Tmo2dUlZQUVfMDd3ZmxXUWFQUTBJdw?oc=5",
-    "source": "The Record from Recorded Future News",
-    "published": "2026-12-17T14:45:38+00:00",
-    "companies": [
-     "Google"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Meta Launches Muse Video 2, Topping Google In AI Video Rankings",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXBrbEF0S21Ia3ZxRmxhWFJUVFhhV0otWUJKa2Q5OXNaOWNMZk52VURHUEtTbU1LV3pIYW1VMWNwTEs4aEpIekFJaUlmRDd3cUtmWDlISXhUX2tBZUJjMUxKSVllbkJLWTNsaFRLbE4xaU5GcmFpYWthazJESDQ5S0xKZFNxbVhsQnNYeldMZE05Zw?oc=5",
-    "source": "Dataconomy",
-    "published": "2026-12-17T14:41:34+00:00",
-    "companies": [
-     "Google",
-     "Meta"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Launch & update"
-   },
-   {
-    "title": "$1M gift from Google will fund Thought Summits +",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGl3d1g1NjFuWmpoZnh6dUhINnNQY1ByanVvV2t5VGk3Y2szLWJLVGJnaUdMcEp5Z043enZoQlpfOUdqWHRYMFFPVDBxaS12T3hpbTBTYXRZRnpoZ2J6M1c4bGpnQzViMEN2eHh4YW94aUlHd0JSelk3UllVeC1QX2N1dHFJQzVn?oc=5",
-    "source": "Cornell Chronicle",
-    "published": "2026-12-17T14:40:37+00:00",
-    "companies": [
-     "Google"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Funding & deals"
-   },
-   {
-    "title": "$1M gift from Google AI for Science will fund Thought Summits +",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHlVdmphX2RqbEF6elZkTXEzd2JUUS1CQ19iVXF3eDh3UEJYaDVTbFBjRTVyWWhuSDVKbFFOWGp6a0luVU9BVEJmMzdpYzdzQ052QllHMmhCV0xfcF9NOHNialBFbDdPTTlMWkxVVTdLWWhkaG90Y01RbEVvaTdmY3pBTlkwejlqejkyN2pzMXlRdHNaMTJB?oc=5",
-    "source": "Cornell Chronicle",
-    "published": "2026-12-17T14:40:37+00:00",
-    "companies": [
-     "Google"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Funding & deals"
-   },
-   {
-    "title": "UK Unveils AI Drug-Discovery Award and Council for 100-Day Goal",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSHRoWGpaV2JqSTZzLXI0bmtuTUROSHRudUZLQl94X3QzVklOS2lNUjh2NjIzdmNNT0VuZHZLMHVyOGZPU3U0bjZQNWNLM3k2ekVYREh5bmlnb2dqMWx4aG9uVHZPQnMwSUQzZGdpbUpEN3Z1X0RwYmpfejBlUkZCSm9zM2RFREJlTnFuLWhB?oc=5",
-    "source": "Unite.AI",
-    "published": "2026-12-17T14:29:05+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Launch & update"
-   },
-   {
-    "title": "The Trust Deficit: How U.S Foreign Policy is Reshaping Global AI Procurement",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RTkN5WTlEUE5reC1mckZJNDR0NVRjNFVmX3hwczR4V0lkQUFiZW9LRkxJRnBocGFXcWxyeFB6ZTJzcVBfd21qOXNNRDZJT2RVWUlLX0g1Z0tYRGxYWFRrUG1XRi1lR1BfX2M1NWF1TlBzV0dVWmVjRE5vSm9Rdw?oc=5",
-    "source": "Just Security",
-    "published": "2026-12-17T14:21:25+00:00",
-    "companies": [],
-    "countries": [
-     "USA"
-    ],
-    "type": "Policy & rules"
-   },
-   {
-    "title": "UK pledges to curb reliance on foreign AI, seek global guardrails in 10-year plan",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbnlqTEZwcXVPT0xvbV9DQzJTMmswaUpGUEJKMkQ1WWZQd1kwTWlFZmZoWGYtR28ybXV0WWVXQjUzUFZhVV9oc2p6b0ZWQ0FQT1dvUmpWenJ2RmxoMUE0bWVxbnZIVkt0MkRoVWlmdmdYdTRpc0NqdnhxWVVkbVl4bmYwZ1VSa050c0E0aEpKWkJyX3JYQ3dnanBpdllwZjNJaTFtV0FtZ2Nxbk43WEcyNHJsRmdINFJ5UmlUVVRVaTZ0QXNlaU5ueW5ETjdIWDhqWUc5TVdjU1gwYlY3U1NlU0Nn0gFaQVVfeXFMTnBONjF4dUgwMjBaTHNtR3FKemR6Z3dsSGtHZUQ2WENUNjVZUUFndFpPSThiS0Z0SUJCWTRnaXhYdG96d0ZUbGdBZTBHYXVkX2d5YTI0NmZKMk53?oc=5",
-    "source": "MLex",
-    "published": "2026-12-17T14:17:09+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Anthropic’s India Lab is Coming—And AI Startups Should Be Very Nervous",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTNZWHBvUWFtVnd4WnNUZzc2Y0N3TzBmaTlCWTMtcmtTSWJJWGgzTlZsLWtaM0FjLUFsQURRTVVNWGhQTkxQVFdQcDh2V0JRdGVxMjRXWURGMDBuZHo2MzBwN09TT1FNTTIzakstcFdXR0hHNVpHU2xoTE1hTDRDd29KTWpDYzdYUldhcmtxekFkd0V0Zk8ybVZ1UWpmS1RaaEJ2UWFQTTRmOFpZR3RaZ3N3?oc=5",
-    "source": "Analytics India Magazine",
-    "published": "2026-12-17T14:13:56+00:00",
-    "companies": [
-     "Anthropic"
-    ],
-    "countries": [
-     "India"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkFVNGxfeWNIUmpId3FqOVJPMGhBaEhwNFl3LWZQTHBZdWh4aFVnMXk1WEJpMWV5ellpMGRFa0FweXR4T0pDOHMtLUptRUhMTGNEajdQRm9fR29EZmhodHlLZEhUM3cyWGFEQ3lEUGM4b2diRThqOHpURTZ1SF96QVVaY08zZTh4OGNoZDVjM1Q0TGxEN2YtajdNQTViTXB1ejBhYVVSQkhjVVNmelNCX2dPeU9VZ3p3Z2NaekE1S1V3TV80dkpn?oc=5",
-    "source": "GOV.UK",
-    "published": "2026-12-17T14:08:50+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Andy Burnham's ten-year plan sets out new approach to AI funding",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeWpVUWpRZmQyLVpKOHpfSGhFa1dDc0w1OEY5UG8zMHhONUI2bUo2R2VGX1ltT09paHF6WkplNzAwbDdKNC1oeHNlQXNtX3BfaGlKWUgwd1Y2c01pR1k4bUZKemxxdW9yV2lyNDM1VFBhNW9LREloUmhzdWpMRTkxZW5Sc2tDWmo0YVdtcGxMODMxeTNYcHVPLXFuMVk?oc=5",
-    "source": "Civil Service World",
-    "published": "2026-12-17T14:07:27+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Funding & deals"
-   },
-   {
-    "title": "Microsoft Boss Issues Warning for 2027 as Trump Expands AI Accord",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjRtME00dkxibVVaTGF3cVZwWmlNbFE2RG9tc3FFQWV3dV9oUWFCeWhhUklwRjZyZTZ5SmFUYUc2bHB1eXBKek5CRXpDLTg0N0c1d2gwcnloemcxYzhrOXZqN016al9ZVmpnRzZ3UTJIeDd4VjRtdF9NcElGQkZJTWV4NndtY1BUMGFzeFhVcjZadk1TaGJn?oc=5",
-    "source": "Newsweek",
-    "published": "2026-12-17T14:06:00+00:00",
-    "companies": [
-     "Microsoft"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "As OpenAI Device Timeline Slips, Company Looks for Corporate Uses",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHNncmRFMFc2MnlseGtmdXRjbDlEUTZmenk1dTdlT1VUa29IWTAwTGJUWW5ZSnMwM1AtVmk1U2FsbXZicXJHVXlsb3VLcEY5UmN0YUZKRUZFZ3Q4UU1TRTFmR180cUhUT2FHejdpejFER1haWTVXdlpRN0paSzhHUmpfLTUtOW5rSFZDbnkyRm50S0FHNTRvLUtGaEtzQQ?oc=5",
-    "source": "The Information",
-    "published": "2026-12-17T14:01:00+00:00",
-    "companies": [
-     "OpenAI"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "From Pushing AI to Ending 700 Years of Lords: Burnham’s UK Plan",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMk12Z3pzSGVCbUZ4N01VTzdBMDBtRmlTT2ZmVVI0N3pJVVp3TEVjUVppZ0s5Sk9yN2xNTW1zZGNrc2h5b2diSWlGQWl0TEg2clJDbTVzZWlzX0VSVmJGMHhqOUQwcWtvd3VpMGhQX1VkamlTV3YyYS1ZODlJR0xuU0UzUTM2Mnd1TVZ2SldvR0hxenU3LWFXUWw3cDN5NEFNYlNLR09hV2FJWG1Nbl9Bb09OSQ?oc=5",
-    "source": "Bloomberg",
-    "published": "2026-12-17T13:47:58+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "UK PM pledges to make Britain a world leader in AI chip manufacturing",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVM4aktHOWhZQXNoTjFFMFphSVJUZ1pmaXZ6UDdlSDA2U3d6YWZBNVdOT3dmdURhU2xPbnBKdllobnBBTThmTy1rckZOdFBMTnU2cU5tbzVQeHZDa1YwS2tnTk1KQVZsUUY5bFNhbVdIZFg1WUtpWUpOem9sY1BHWmoxNHAzTWFfR2lKTkt6eGhDeUxTSFlxc0pPWkVodw?oc=5",
-    "source": "Tech.eu",
-    "published": "2026-12-17T13:47:50+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Research Integrity & AI: Why Trust Will Decide India’s Scientific Century",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2FkZGZwc3c4bG01VlRtSGh5M3dhUjVkUHpfRHNNV3B2ZjNfaTdDV0s1QjF6UU5mRWtTN0M4bzdqRDAzb0Q4ZTdlbEduTUpnS1FMZVVTbU90aEdtU3JZb3lUaUdHQVhhYklncmlWTVc5Q0VxNHZoNENmV2tMNWtxTUM1N1R1X0I2dXZJaGR6VzBWWmRrbWd3MzB4SEFyMVpGeWV4c2tzYVRaNHZBV0dxbA?oc=5",
-    "source": "BW Disrupt",
-    "published": "2026-12-17T13:46:35+00:00",
-    "companies": [],
-    "countries": [
-     "India"
-    ],
-    "type": "Research"
-   },
-   {
-    "title": "Exclusive: Drones, missiles, AI jump to front of India’s arms-buying queue in 2-yr modernisation push",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeC16WmhNNEp3RUUxTV8wWVcxWEszQkN3bDdUb0lKWjQwZHpFOW1HSHlTNU5lNWs2OFNBTjJId2JmZlRsYkx4SnA1MmZCTS1yV3g0eU52MG1wRmNxb1Q2N190QlowZUVUcU5nY0wwTnFXa1JtdExlS0NsZ3RSZGtzRHhkUU5pQS1tRGF6d0NaaXROZDEtMnF6V2FPYVdoaENFSExjMUU3NDBGdmxDeHE1MzlUby1nMnRIR2pGVlVJM0Ryajl3NXM0anZfaW0xU2vSAdQBQVVfeXFMUEZsZVpnMmhKMjg4cVlrcFhYSWVLX1pNOXNDV2JEQ1pQbU9PdlhiTWo0MmJvZnZ3eEdkS3Jpb2xHTnM2WkRxaU4yQUMzQjJST2tqa0tmMV9xcXBZTjBsVFZweTVvd0pYZHd5ZDk1TVloeTZfemxGcTM0S0RTc082TmZYMno2OEdVWGNaaXBjOVFTalNhWVZNc3FYYzlac0dnbFkxUlFYeW1oMDNjcFA4Y3QzZU5QZEdhNG9MUmFSblpTREEwdkdjbTQzYkgyQktrT01fTjY?oc=5",
-    "source": "ThePrint",
-    "published": "2026-12-17T13:29:22+00:00",
-    "companies": [],
-    "countries": [
-     "India"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Amazon and Microsoft join Trump's voluntary White House AI safety accord",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FZktXTHdWb1M2M0U2QVBxX1BLZTBmLThYQWg2dTNqVjJnYVoxM1JEU01pNEdFQmNWX3BhZl8tcWdYYXYtSWp3VGNyQkdmRGFqSFIwYVlCZ1pUWTZPOVFHOEVGckstZWlmY0pWMXh1Z0NaTy1KLTFvb0JzSmk?oc=5",
-    "source": "Quartz",
-    "published": "2026-12-17T12:53:08+00:00",
-    "companies": [
-     "Microsoft"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Prime Minister launches Hope for Britain: A ten-year plan to put people and places back in control",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbjVMV1dURzlkUEFyOGtsMlFTNHl6QjZmdGdyUWtfMWFYblhkZ3RwR0NXNFB4cjVHNEsxQ09CUXJOakNRY3FLczYxTVgwY1ZKbTBEbEJoUmNtTFdzN2hlOXdhWjljNmlFV2N1TkVRcnRXZjlFVDNPOHFkb0lpY1Q0VFlaQ2lXOEQ0cjdOT3NUd1ViVUdONi0yS04xYXF1NHVFQjNiaDVhQUhEcmlMTlh0U280RC1leXNTVm1wVlNFdzE4OUhHRVlvUUljZUU?oc=5",
-    "source": "GOV.UK",
-    "published": "2026-12-17T12:33:48+00:00",
-    "companies": [],
-    "countries": [
-     "UK"
-    ],
-    "type": "Launch & update"
-   },
-   {
-    "title": "Chinese quantum scientist warns of US AI cryptography ‘black hole’",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVlk4SXpRWEsxc3BIYTg2dGFIVG9sVFR5N05aMFpVQ3dqNi1OYVFBd1ZZMW1UcEdxX2tDN0NlQjM2UGM5cm9QMHo0VGZmc21NY1p0cVBQUWdyZHgya3lmTTJkTEZhem9CY1M5Zk90ekh3eV9Nb3VuS1B2WG5fRVFndVhQZjJQY21ncF8zaU9sSk5XWjMwcGttS0hpVHRZbGJud1FQY2lLSEQ0WFBjTzI1c1V0TkJBcGFVTWxzSE5lOXNrTGtXclFpa9IByAFBVV95cUxNRzFld25XNk1QSm5Tb0ZMRVdseUxFQzljb3JISnI1NnZSZnR0aDdIenltTm5Uc0tLc2lsQUt5SXpfTl9IWWk3OXM5a2twSUhWOG5aVmdHNHByd2s5RG13NXF0bE9TeFFpMDVjeEliZ1lwUTRhSXhVcDJoZXBoOXhQZTRoank5V3YtYjlBbmt1SDRjQ1ZQSkRKMHdMbmw1cXh0cWI2MmpiOWNFaXFDaDk3Z0ZSUTN2RUxzZkxJTUp2Q0sxY1czZk1Xeg?oc=5",
-    "source": "South China Morning Post",
-    "published": "2026-12-17T12:00:09+00:00",
-    "companies": [],
-    "countries": [
-     "USA"
-    ],
-    "type": "Research"
-   },
-   {
-    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGtmSmFiVHNxdXk3Y211ZGlidjFJNHRFVmdpRi1BQmZ4UlAybzkxdWJWelhzWnY4UUFVQnl5OThSTXZINEdrdGpPOVdzN1AzYS1CWVNCYzVzVlBkWDdJdjlZMXhsa193MjJBLTgtaE1mWkVNOUtCaVNzd0dLT2FVR1JZVHdxUdIBiwFBVV95cUxQXzlzbmE0TnpIQ2Njd2F0bEJELTVaVGtyeXpNY3ZOUklBbmZKNzVXcnlTQlJhaF80Q3JLMnVNLWxaMDJoNks4Y2dmbDRsWDJQaTVCSVVKUWJ1SDhTS0o3YTVFQTZHcVdqaS1rMHFWZEctSklHd2tBTzR1bmI3TmYzMlNGcGdKWkVFNW9R?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-17T12:00:01+00:00",
-    "companies": [],
-    "countries": [
-     "USA"
-    ],
-    "type": "Other"
-   },
-   {
-    "title": "Amazon and Microsoft join the White House voluntary AI safety accord",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd1dDQ3pLb1JST012RzRadGl4c2NlNl94S2lvUHQ2dl9kTWRpRVE0QjBZQVFHcTZCSFh5d09UOWpKMEhnMDZPZFk1S1VuSF9jYXVHYjJXWXl1OWo4SXl6VlluYkVzenBGQWM5eHFVendqRVdCaXJCaE5vNE1tZkk?oc=5",
-    "source": "CASRAI",
-    "published": "2026-12-17T11:59:32+00:00",
-    "companies": [
-     "Microsoft"
-    ],
-    "countries": [
-     "Global"
-    ],
-    "type": "Other"
    }
   ],
-  "briefing": "- Former employees say OpenAI and Anthropic prioritized winning over safety\n- Smart glasses vs other wearable tech: Biggest differences to know\n- When AI starts acting for the bank: who owns the decision?\n- India, Morocco discuss trade expansion, cooperation in AI, semiconductors and infrastructure\n- Introducing GPT-Live-1.2 with full-duplex video"
+  "briefing": "- How to Turn Off Meta AI on WhatsApp, Facebook and Instagram\n- Meta’s new AI video tool sends a signal to Meta stock investors\n- OpenAI says its researchers struggle to understand decisions made by AI agents\n- Anthropic’s guardrails against open science will rapidly increase AI risk\n- Will the AI companion era make us better or worse people?"
  },
  "links": [
   {
